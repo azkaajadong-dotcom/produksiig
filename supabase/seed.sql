@@ -1,0 +1,10 @@
+-- KARSAVENA — local development seed
+--
+-- Intentionally empty. KARSAVENA must never ship mock data as production data,
+-- and seeding fake users/projects would make it easy to mistake demo rows for
+-- real records. Create real accounts through Supabase Auth (locally or in a
+-- staging project) and real projects through the application.
+--
+-- If you later need deterministic fixtures for local UI work, add them here
+-- with obvious test markers (e.g. email domain "@example.test") and never
+-- copy this file to a production database.

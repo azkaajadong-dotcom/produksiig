@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Next.js
+.next/
+out/
+next-env.d.ts
+
+# Testing
+coverage/
+.vitest/
+
+# Environment files (never commit secrets)
+.env
+.env.*
+!.env.example
+!.env.test.example
+
+# Vercel
+.vercel/
+
+# Supabase local state
+supabase/.branches/
+supabase/.temp/
+supabase/.env.keys
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Editor / OS
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# TypeScript incremental build info
+*.tsbuildinfo
